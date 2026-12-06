@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Voyage Tracable Creative Galaxy Architecture Diagram">
+  <defs>
+    <radialGradient id="cbg" cx="50%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#171430"/>
+      <stop offset="100%" stop-color="#090910"/>
+    </radialGradient>
+    <linearGradient id="coreStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#4D7CFF"/>
+    </linearGradient>
+    <filter id="nodeGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="500" rx="18" fill="url(#cbg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="498.5" rx="17.5" fill="none" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <text x="600" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#A78BFA" letter-spacing="2.2">CREATIVE GALAXY ARCHITECTURE · SUBSTRATE TO WORLDS</text>
+
+  <!-- Central Substrate Core -->
+  <rect x="425" y="148" width="350" height="204" rx="16" fill="#121226" stroke="url(#coreStroke)" stroke-width="2"/>
+  <text x="600" y="178" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">Voyage Engine &amp; Open Substrate</text>
+  <text x="600" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#A78BFA">github.com/dcharlot65-voyage</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E1">
+    <rect x="444" y="214" width="150" height="28" rx="6" fill="#1E1B3A" stroke="#8B5CF6" stroke-opacity="0.35"/>
+    <text x="519" y="232" text-anchor="middle">Rust + wgpu / WebXR</text>
+
+    <rect x="606" y="214" width="150" height="28" rx="6" fill="#1E1B3A" stroke="#4D7CFF" stroke-opacity="0.35"/>
+    <text x="681" y="232" text-anchor="middle">60 Hz Rapier SIMD</text>
+
+    <rect x="444" y="250" width="150" height="28" rx="6" fill="#1E1B3A" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <text x="519" y="268" text-anchor="middle">Studio Vector Graph</text>
+
+    <rect x="606" y="250" width="150" height="28" rx="6" fill="#1E1B3A" stroke="#10B981" stroke-opacity="0.35"/>
+    <text x="681" y="268" text-anchor="middle">Comic Ink &amp; Anime Cel</text>
+
+    <rect x="444" y="286" width="150" height="28" rx="6" fill="#1E1B3A" stroke="#DAA520" stroke-opacity="0.35"/>
+    <text x="519" y="304" text-anchor="middle">Equal-Law MCP &amp; A2A</text>
+
+    <rect x="606" y="286" width="150" height="28" rx="6" fill="#1E1B3A" stroke="#F59E0B" stroke-opacity="0.35"/>
+    <text x="681" y="304" text-anchor="middle">5-Lang WASM Optics</text>
+  </g>
+  <text x="600" y="336" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94A3B8">Universal Hardware Input · Ed25519 + ML-DSA-65 Receipts</text>
+
+  <!-- Connector Beams -->
+  <g fill="none" stroke-width="1.75" stroke-opacity="0.65">
+    <path d="M 425 182 L 340 112" stroke="#4D7CFF"/>
+    <path d="M 425 250 L 340 250" stroke="#22D3EE"/>
+    <path d="M 425 318 L 340 388" stroke="#A78BFA"/>
+    <path d="M 775 182 L 860 112" stroke="#10B981"/>
+    <path d="M 775 250 L 860 250" stroke="#DAA520"/>
+    <path d="M 775 318 L 860 388" stroke="#F59E0B"/>
+  </g>
+
+  <!-- Left Top: PlayDimension -->
+  <rect x="40" y="64" width="300" height="96" rx="14" fill="#10152A" stroke="#4D7CFF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="64" cy="90" r="6" fill="#4D7CFF" filter="url(#nodeGlow)"/>
+  <text x="80" y="95" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">PlayDimension</text>
+  <text x="60" y="117" font-family="ui-monospace, monospace" font-size="11" fill="#93C5FD">playdimension.ai · 46 Subdomain Worlds</text>
+  <text x="60" y="138" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Faeble, Holodeck, Overture, Studio, Rogue</text>
+
+  <!-- Left Middle: Going Places STEAM -->
+  <rect x="40" y="202" width="300" height="96" rx="14" fill="#0D1824" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="64" cy="228" r="6" fill="#22D3EE" filter="url(#nodeGlow)"/>
+  <text x="80" y="233" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">Going Places STEAM</text>
+  <text x="60" y="255" font-family="ui-monospace, monospace" font-size="11" fill="#67E8F9">steam.voyagetracable.com</text>
+  <text x="60" y="276" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">6 Seasons, 2.2 km Archipelago, Sense Lab</text>
+
+  <!-- Left Bottom: Agent Games -->
+  <rect x="40" y="340" width="300" height="96" rx="14" fill="#151029" stroke="#A78BFA" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="64" cy="366" r="6" fill="#A78BFA" filter="url(#nodeGlow)"/>
+  <text x="80" y="371" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">Agent Games</text>
+  <text x="60" y="393" font-family="ui-monospace, monospace" font-size="11" fill="#DDD6FE">agntic.games · play.agntic.games</text>
+  <text x="60" y="414" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">SPECTRA Studio, The Construct, Agent-7</text>
+
+  <!-- Right Top: Inspired Mile -->
+  <rect x="860" y="64" width="300" height="96" rx="14" fill="#0D1C19" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="884" cy="90" r="6" fill="#10B981" filter="url(#nodeGlow)"/>
+  <text x="900" y="95" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">Inspired Mile</text>
+  <text x="880" y="117" font-family="ui-monospace, monospace" font-size="11" fill="#6EE7B7">inspiredmile.com · 4 Authored Worlds</text>
+  <text x="880" y="138" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Sonnet Man, Chess Fighter, Waysong, VoxelCamp</text>
+
+  <!-- Right Middle: DJC Publishing -->
+  <rect x="860" y="202" width="300" height="96" rx="14" fill="#1D170E" stroke="#DAA520" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="884" cy="228" r="6" fill="#DAA520" filter="url(#nodeGlow)"/>
+  <text x="900" y="233" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">David J Charlot Publishing</text>
+  <text x="880" y="255" font-family="ui-monospace, monospace" font-size="11" fill="#FDE68A">publishing.davidjcharlot.com · read.*</text>
+  <text x="880" y="276" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">200+ Open Books &amp; Natural Audio Editions</text>
+
+  <!-- Right Bottom: Food Science -->
+  <rect x="860" y="340" width="300" height="96" rx="14" fill="#1B130B" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="884" cy="366" r="6" fill="#F59E0B" filter="url(#nodeGlow)"/>
+  <text x="900" y="371" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">The Food Science Company</text>
+  <text x="880" y="393" font-family="ui-monospace, monospace" font-size="11" fill="#FCD34D">manna.science · buna.science · vino.science</text>
+  <text x="880" y="414" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">NIR Spectroscopy, CEA &amp; WASM Sommeliers</text>
+
+  <!-- Bottom Open Source Package Index Strip -->
+  <text x="600" y="476" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">voyage-sdk · ink-cel-shaders · rapier-world-kit · studio-state-graph · equal-law-protocol · going-places-sense-lab</text>
+</svg>

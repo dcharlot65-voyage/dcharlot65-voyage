@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Voyage Tracable Creative Galaxy">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#1A1634"/>
+      <stop offset="55%" stop-color="#0E0E1A"/>
+      <stop offset="100%" stop-color="#07070D"/>
+    </radialGradient>
+    <linearGradient id="violetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeMaskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="14%" stop-color="#FFFFFF"/>
+      <stop offset="86%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="fadeMask">
+      <rect width="1200" height="360" fill="url(#edgeMaskGrad)"/>
+    </mask>
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowNode" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="19.5" fill="none" stroke="#8B5CF6" stroke-opacity="0.24" stroke-width="1.5"/>
+
+  <!-- Subtle coordinate grid -->
+  <g stroke="#8B5CF6" stroke-opacity="0.06" stroke-width="1" mask="url(#fadeMask)">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="150" y1="0" x2="150" y2="360"/>
+    <line x1="300" y1="0" x2="300" y2="360"/>
+    <line x1="450" y1="0" x2="450" y2="360"/>
+    <line x1="600" y1="0" x2="600" y2="360"/>
+    <line x1="750" y1="0" x2="750" y2="360"/>
+    <line x1="900" y1="0" x2="900" y2="360"/>
+    <line x1="1050" y1="0" x2="1050" y2="360"/>
+  </g>
+
+  <!-- Triple tilted orbital constellation rings -->
+  <g fill="none" stroke="#8B5CF6" mask="url(#fadeMask)">
+    <ellipse cx="600" cy="180" rx="450" ry="145" stroke-opacity="0.16" stroke-width="1.1"/>
+    <ellipse cx="600" cy="180" rx="380" ry="96" stroke-opacity="0.14" stroke-width="1" transform="rotate(-17, 600, 180)"/>
+    <ellipse cx="600" cy="180" rx="380" ry="96" stroke-opacity="0.14" stroke-width="1" transform="rotate(17, 600, 180)"/>
+  </g>
+
+  <!-- Constellation star field -->
+  <g fill="#C4B5FD">
+    <circle cx="95" cy="58" r="1.5" opacity="0.45"/>
+    <circle cx="195" cy="296" r="1.3" opacity="0.35"/>
+    <circle cx="265" cy="76" r="1.8" opacity="0.4"/>
+    <circle cx="348" cy="312" r="1.2" opacity="0.3"/>
+    <circle cx="852" cy="48" r="1.2" opacity="0.35"/>
+    <circle cx="940" cy="306" r="1.8" opacity="0.4"/>
+    <circle cx="1015" cy="72" r="1.4" opacity="0.35"/>
+    <circle cx="1108" cy="285" r="1.6" opacity="0.45"/>
+  </g>
+
+  <!-- Connecting constellation struts -->
+  <g stroke-width="0.9" stroke-opacity="0.22">
+    <line x1="190" y1="115" x2="355" y2="148" stroke="#4D7CFF"/>
+    <line x1="190" y1="245" x2="355" y2="212" stroke="#22D3EE"/>
+    <line x1="600" y1="38" x2="600" y2="68" stroke="#A78BFA"/>
+    <line x1="1010" y1="115" x2="845" y2="148" stroke="#10B981"/>
+    <line x1="1010" y1="245" x2="845" y2="212" stroke="#DAA520"/>
+    <line x1="600" y1="322" x2="600" y2="294" stroke="#F59E0B"/>
+  </g>
+
+  <!-- Six Creative Galaxy Venture Nodes -->
+  <!-- Left upper: PlayDimension -->
+  <g filter="url(#glowNode)">
+    <circle cx="190" cy="115" r="6" fill="#4D7CFF"/>
+    <circle cx="190" cy="115" r="11" fill="none" stroke="#4D7CFF" stroke-opacity="0.45" stroke-width="1"/>
+  </g>
+  <text x="190" y="94" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#93C5FD" letter-spacing="0.8">PLAYDIMENSION</text>
+
+  <!-- Left lower: Going Places STEAM -->
+  <g filter="url(#glowNode)">
+    <circle cx="190" cy="245" r="6" fill="#22D3EE"/>
+    <circle cx="190" cy="245" r="11" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+  </g>
+  <text x="190" y="271" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#67E8F9" letter-spacing="0.8">GOING PLACES STEAM</text>
+
+  <!-- Right upper: Inspired Mile -->
+  <g filter="url(#glowNode)">
+    <circle cx="1010" cy="115" r="6" fill="#10B981"/>
+    <circle cx="1010" cy="115" r="11" fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+  </g>
+  <text x="1010" y="94" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#6EE7B7" letter-spacing="0.8">INSPIRED MILE</text>
+
+  <!-- Right lower: DJC Publishing -->
+  <g filter="url(#glowNode)">
+    <circle cx="1010" cy="245" r="6" fill="#DAA520"/>
+    <circle cx="1010" cy="245" r="11" fill="none" stroke="#DAA520" stroke-opacity="0.45" stroke-width="1"/>
+  </g>
+  <text x="1010" y="271" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#FDE68A" letter-spacing="0.8">DJC PUBLISHING</text>
+
+  <!-- Top pole: Agent Games -->
+  <g filter="url(#glowNode)">
+    <circle cx="600" cy="38" r="5" fill="#A78BFA"/>
+  </g>
+  <text x="600" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#DDD6FE" letter-spacing="1.2">AGENT GAMES</text>
+
+  <!-- Bottom pole: Manna Food Science -->
+  <g filter="url(#glowNode)">
+    <circle cx="600" cy="322" r="5" fill="#F59E0B"/>
+  </g>
+  <text x="600" y="344" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FCD34D" letter-spacing="1.2">THE FOOD SCIENCE CO.</text>
+
+  <!-- Central VT Monogram -->
+  <g transform="translate(552, 68)" filter="url(#glowSoft)">
+    <path d="M 4 6 L 38 78 L 44 62" fill="none" stroke="url(#violetGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 44 62 L 50 78 L 84 6" fill="none" stroke="url(#violetGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="60" y1="28" x2="96" y2="28" stroke="url(#violetGrad)" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Brand Headline -->
+  <text x="600" y="196" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="800" font-size="46" fill="#FFFFFF" letter-spacing="4">VOYAGE TRACABLE</text>
+  <text x="600" y="229" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="500" font-size="18" fill="#CBD5E1" letter-spacing="1.5">Where Ideas Become Worlds</text>
+
+  <!-- Divider rule -->
+  <rect x="260" y="250" width="680" height="1.5" fill="url(#ruleGrad)"/>
+
+  <!-- Technical substrate strip -->
+  <text x="600" y="278" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#A78BFA" letter-spacing="1.4">SAFE RUST &amp; WGPU  ·  60 HZ WASM-SIMD RAPIER PHYSICS  ·  COMIC INK &amp; ANIME CEL  ·  EQUAL-LAW MCP</text>
+</svg>
