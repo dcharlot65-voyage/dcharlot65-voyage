@@ -80,69 +80,69 @@
 
   <!-- Connecting constellation struts -->
   <g stroke-width="0.9" stroke-opacity="0.22">
-    <line x1="190" y1="115" x2="355" y2="148" stroke="#4D7CFF"/>
-    <line x1="190" y1="245" x2="355" y2="212" stroke="#22D3EE"/>
-    <line x1="600" y1="38" x2="600" y2="68" stroke="#A78BFA"/>
-    <line x1="1010" y1="115" x2="845" y2="148" stroke="#10B981"/>
-    <line x1="1010" y1="245" x2="845" y2="212" stroke="#DAA520"/>
-    <line x1="600" y1="322" x2="600" y2="294" stroke="#F59E0B"/>
+    <line x1="135" y1="108" x2="345" y2="146" stroke="#4D7CFF"/>
+    <line x1="135" y1="224" x2="345" y2="205" stroke="#22D3EE"/>
+    <line x1="600" y1="36" x2="600" y2="68" stroke="#A78BFA"/>
+    <line x1="1065" y1="108" x2="855" y2="146" stroke="#10B981"/>
+    <line x1="1065" y1="224" x2="855" y2="205" stroke="#DAA520"/>
+    <line x1="600" y1="324" x2="600" y2="304" stroke="#F59E0B"/>
   </g>
 
   <!-- Six Creative Galaxy Venture Nodes -->
   <!-- Left upper: PlayDimension -->
   <g filter="url(#glowNode)">
-    <circle cx="190" cy="115" r="6" fill="#4D7CFF"/>
-    <circle cx="190" cy="115" r="11" fill="none" stroke="#4D7CFF" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="135" cy="108" r="6" fill="#4D7CFF"/>
+    <circle cx="135" cy="108" r="11" fill="none" stroke="#4D7CFF" stroke-opacity="0.45" stroke-width="1"/>
   </g>
-  <text x="190" y="94" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#93C5FD" letter-spacing="0.8">PLAYDIMENSION</text>
+  <text x="135" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#93C5FD" letter-spacing="0.8">PLAYDIMENSION</text>
 
   <!-- Left lower: Going Places STEAM -->
   <g filter="url(#glowNode)">
-    <circle cx="190" cy="245" r="6" fill="#22D3EE"/>
-    <circle cx="190" cy="245" r="11" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="135" cy="224" r="6" fill="#22D3EE"/>
+    <circle cx="135" cy="224" r="11" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
   </g>
-  <text x="190" y="271" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#67E8F9" letter-spacing="0.8">GOING PLACES STEAM</text>
+  <text x="135" y="250" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#67E8F9" letter-spacing="0.8">GOING PLACES STEAM</text>
 
   <!-- Right upper: Inspired Mile -->
   <g filter="url(#glowNode)">
-    <circle cx="1010" cy="115" r="6" fill="#10B981"/>
-    <circle cx="1010" cy="115" r="11" fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="1065" cy="108" r="6" fill="#10B981"/>
+    <circle cx="1065" cy="108" r="11" fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
   </g>
-  <text x="1010" y="94" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#6EE7B7" letter-spacing="0.8">INSPIRED MILE</text>
+  <text x="1065" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#6EE7B7" letter-spacing="0.8">INSPIRED MILE</text>
 
   <!-- Right lower: DJC Publishing -->
   <g filter="url(#glowNode)">
-    <circle cx="1010" cy="245" r="6" fill="#DAA520"/>
-    <circle cx="1010" cy="245" r="11" fill="none" stroke="#DAA520" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="1065" cy="224" r="6" fill="#DAA520"/>
+    <circle cx="1065" cy="224" r="11" fill="none" stroke="#DAA520" stroke-opacity="0.45" stroke-width="1"/>
   </g>
-  <text x="1010" y="271" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#FDE68A" letter-spacing="0.8">DJC PUBLISHING</text>
+  <text x="1065" y="250" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#FDE68A" letter-spacing="0.8">DJC PUBLISHING</text>
 
   <!-- Top pole: Agent Games -->
   <g filter="url(#glowNode)">
-    <circle cx="600" cy="38" r="5" fill="#A78BFA"/>
+    <circle cx="600" cy="36" r="5" fill="#A78BFA"/>
   </g>
-  <text x="600" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#DDD6FE" letter-spacing="1.2">AGENT GAMES</text>
+  <text x="600" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#DDD6FE" letter-spacing="1.2">AGENT GAMES</text>
 
   <!-- Bottom pole: Manna Food Science -->
   <g filter="url(#glowNode)">
-    <circle cx="600" cy="322" r="5" fill="#F59E0B"/>
+    <circle cx="600" cy="324" r="5" fill="#F59E0B"/>
   </g>
-  <text x="600" y="344" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FCD34D" letter-spacing="1.2">THE FOOD SCIENCE CO.</text>
+  <text x="600" y="346" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FCD34D" letter-spacing="1.2">THE FOOD SCIENCE CO.</text>
 
   <!-- Central VT Monogram -->
-  <g transform="translate(552, 68)" filter="url(#glowSoft)">
+  <g transform="translate(552, 66)" filter="url(#glowSoft)">
     <path d="M 4 6 L 38 78 L 44 62" fill="none" stroke="url(#violetGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M 44 62 L 50 78 L 84 6" fill="none" stroke="url(#violetGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
     <line x1="60" y1="28" x2="96" y2="28" stroke="url(#violetGrad)" stroke-width="4" stroke-linecap="round"/>
   </g>
 
   <!-- Brand Headline -->
-  <text x="600" y="196" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="800" font-size="46" fill="#FFFFFF" letter-spacing="4">VOYAGE TRACABLE</text>
-  <text x="600" y="229" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="500" font-size="18" fill="#CBD5E1" letter-spacing="1.5">Where Ideas Become Worlds</text>
+  <text x="600" y="194" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="800" font-size="46" fill="#FFFFFF" letter-spacing="4">VOYAGE TRACABLE</text>
+  <text x="600" y="227" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="500" font-size="18" fill="#CBD5E1" letter-spacing="1.5">Where Ideas Become Worlds</text>
 
   <!-- Divider rule -->
-  <rect x="260" y="250" width="680" height="1.5" fill="url(#ruleGrad)"/>
+  <rect x="240" y="262" width="720" height="1.5" fill="url(#ruleGrad)"/>
 
   <!-- Technical substrate strip -->
-  <text x="600" y="278" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#A78BFA" letter-spacing="1.4">SAFE RUST &amp; WGPU  ·  60 HZ WASM-SIMD RAPIER PHYSICS  ·  COMIC INK &amp; ANIME CEL  ·  EQUAL-LAW MCP</text>
+  <text x="600" y="290" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#A78BFA" letter-spacing="1.1">SAFE RUST &amp; WGPU · 60 HZ WASM-SIMD RAPIER PHYSICS · COMIC INK &amp; ANIME CEL · EQUAL-LAW MCP</text>
 </svg>
