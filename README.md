@@ -11,9 +11,13 @@
 <p align="center">
   <a href="https://voyagetracable.com"><strong>voyagetracable.com</strong></a>
   &nbsp;&middot;&nbsp;
+  <a href="https://voyagetracable.com/whitepaper"><strong>Technical Monograph</strong></a>
+  &nbsp;&middot;&nbsp;
   <a href="https://playdimension.ai">PlayDimension</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://playdimension.ai/forge">Studio 3D IDE</a>
+  <a href="https://playdimension.ai/proof#ggc-conformance">GGC WASM Proof</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://playdimension.ai/forge?ws=ggc">Studio GGC &amp; Previs</a>
   &nbsp;&middot;&nbsp;
   <a href="https://steam.voyagetracable.com">Going Places STEAM</a>
   &nbsp;&middot;&nbsp;
@@ -51,11 +55,15 @@ Our public engineering repositories extract the reusable SDKs, stylized shaders,
 | [**`voyage-sdk`**](https://github.com/dcharlot65-voyage/voyage-sdk) | Cross-subdomain Voyage Passport & Party sync client, canonical `{slug}.playdimension.ai` manifest resolver, and Universal Hardware Input mapper | JavaScript ESM / Zero-Dep | [playdimension.ai](https://playdimension.ai) |
 | [**`ink-cel-shaders`**](https://github.com/dcharlot65-voyage/ink-cel-shaders) | Production GLSL + WGSL Comic Ink, Anime Cel, rotated CMYK halftone, Sobel silhouette, and `12fps`/`8fps` stepped-motion animation pipeline | GLSL / WGSL / ESM | [playdimension.ai/forge](https://playdimension.ai/forge) |
 | [**`rapier-world-kit`**](https://github.com/dcharlot65-voyage/rapier-world-kit) | Deterministic 60 Hz WASM-SIMD physics accumulator, quaternion slerp interpolator, Archimedes fluid buoyancy, and 4-wheel raycast suspension kit | WASM-SIMD / Rapier | [overture.playdimension.ai](https://overture.playdimension.ai) |
-| [**`studio-state-graph`**](https://github.com/dcharlot65-voyage/studio-state-graph) | 2D vector state-machine evaluator, lossless Edit/Play undo-redo command stack, and IEEE-compliant binary `.glb` (`glTF 2.0`) mesh exporter | JavaScript ESM / glTF 2.0 | [playdimension.ai/forge](https://playdimension.ai/forge) |
-| [**`equal-law-protocol`**](https://github.com/dcharlot65-voyage/equal-law-protocol) | Equal-Law Human & Agent Gameplay envelope validator, A2A 1.0 `agent-card.json` checker, Streamable MCP helper, and SHA-256 chain receipts | JSON-RPC / MCP / A2A | [agntic.games](https://agntic.games) |
+| [**`studio-state-graph`**](https://github.com/dcharlot65-voyage/studio-state-graph) (`v1.1.0`) | 2D vector state-machine evaluator, lossless undo-redo stack, `asset-manifest/0` validator, deterministic `.glb` baker, and bounded `assets.set_pivot` repair | JavaScript ESM / glTF 2.0 | [playdimension.ai/forge?ws=ggc](https://playdimension.ai/forge?ws=ggc) |
+| [**`equal-law-protocol`**](https://github.com/dcharlot65-voyage/equal-law-protocol) (`v1.1.0`) | Equal-Law Human & Agent Gameplay envelope validator, GGC v0 content-ID / `GGRQ` encoder, canonical `voyage-verdict` serializer, `RatchetHashLedger`, A2A 1.0 & MCP helpers | JSON-RPC / MCP / A2A | [playdimension.ai/proof#ggc-conformance](https://playdimension.ai/proof#ggc-conformance) |
 | [**`going-places-sense-lab`**](https://github.com/dcharlot65-voyage/going-places-sense-lab) | Interactive Chladni eigenmode acoustics, Kuramoto RK4 firefly synchronization solver, Snell refraction, thin-lens optics, and harmonic tide math | Pure Math / ESM | [steam.voyagetracable.com](https://steam.voyagetracable.com) |
 
 Every public package above includes zero-dependency ESM modules and automated `node:test` verification suites.
+
+### December 2026 Architecture Monograph
+
+- **[Voyage: Designing a State-of-the-Art Deterministic Generative Gaming Ecosystem](https://voyagetracable.com/whitepaper)** (David Charlot, December 2026): Full technical specification covering the zero-import GGC v0 WASM wire contract, Layer A declared geometry gate, `rx` Ratchet harness with honest null energy provenance (`D-100`), `T-1058` deterministic Previs `YUV4MPEG2` + `Cmono16` depth conditioning, Equal-Law parity, and `D-093` hybrid `Ed25519 + ML-DSA-65` signatures. Live second-host browser verification executes on [playdimension.ai/proof#ggc-conformance](https://playdimension.ai/proof#ggc-conformance).
 
 ---
 
