@@ -56,14 +56,18 @@ Our public engineering repositories extract the reusable SDKs, stylized shaders,
 | [**`ink-cel-shaders`**](https://github.com/dcharlot65-voyage/ink-cel-shaders) | Production GLSL + WGSL Comic Ink, Anime Cel, rotated CMYK halftone, Sobel silhouette, and `12fps`/`8fps` stepped-motion animation pipeline | GLSL / WGSL / ESM | [playdimension.ai/forge](https://playdimension.ai/forge) |
 | [**`rapier-world-kit`**](https://github.com/dcharlot65-voyage/rapier-world-kit) | Deterministic 60 Hz WASM-SIMD physics accumulator, quaternion slerp interpolator, Archimedes fluid buoyancy, and 4-wheel raycast suspension kit | WASM-SIMD / Rapier | [overture.playdimension.ai](https://overture.playdimension.ai) |
 | [**`studio-state-graph`**](https://github.com/dcharlot65-voyage/studio-state-graph) (`v1.1.0`) | 2D vector state-machine evaluator, lossless undo-redo stack, `asset-manifest/0` validator, deterministic `.glb` baker, and bounded `assets.set_pivot` repair | JavaScript ESM / glTF 2.0 | [playdimension.ai/forge?ws=ggc](https://playdimension.ai/forge?ws=ggc) |
-| [**`equal-law-protocol`**](https://github.com/dcharlot65-voyage/equal-law-protocol) (`v1.1.0`) | Equal-Law Human & Agent Gameplay envelope validator, GGC v0 content-ID / `GGRQ` encoder, canonical `voyage-verdict` serializer, `RatchetHashLedger`, A2A 1.0 & MCP helpers | JSON-RPC / MCP / A2A | [playdimension.ai/proof#ggc-conformance](https://playdimension.ai/proof#ggc-conformance) |
+| [**`equal-law-protocol`**](https://github.com/dcharlot65-voyage/equal-law-protocol) (`v1.2.0`) | Equal-Law Human & Agent Gameplay envelope validator, GGC v0 content-ID / `GGRQ` encoder, offline `--no-llm` Skill/MCP security scanner, GEO & A2A 1.0 readiness auditor, `RatchetHashLedger` | JSON-RPC / MCP / A2A | [playdimension.ai/proof#agent-security-geo](https://playdimension.ai/proof#agent-security-geo) |
 | [**`going-places-sense-lab`**](https://github.com/dcharlot65-voyage/going-places-sense-lab) | Interactive Chladni eigenmode acoustics, Kuramoto RK4 firefly synchronization solver, Snell refraction, thin-lens optics, and harmonic tide math | Pure Math / ESM | [steam.voyagetracable.com](https://steam.voyagetracable.com) |
 
 Every public package above includes zero-dependency ESM modules and automated `node:test` verification suites.
 
 ### December 2026 Architecture Monograph
 
-- **[Voyage: Designing a State-of-the-Art Deterministic Generative Gaming Ecosystem](https://voyagetracable.com/whitepaper)** (David Charlot, December 2026): Full technical specification covering the zero-import GGC v0 WASM wire contract, Layer A declared geometry gate, `rx` Ratchet harness with honest null energy provenance (`D-100`), `T-1058` deterministic Previs `YUV4MPEG2` + `Cmono16` depth conditioning, Equal-Law parity, and `D-093` hybrid `Ed25519 + ML-DSA-65` signatures. Live second-host browser verification executes on [playdimension.ai/proof#ggc-conformance](https://playdimension.ai/proof#ggc-conformance).
+<p align="center">
+  <img src="./assets/deterministic-pipeline.svg" alt="Voyage Five-Stage Deterministic Gaming Pipeline" width="100%" />
+</p>
+
+- **[Voyage: Designing a State-of-the-Art Deterministic Generative Gaming Ecosystem](https://voyagetracable.com/whitepaper)** (David Charlot, December 2026): Full technical specification covering the zero-import GGC v0 WASM wire contract (`rotorcraft` and `hoverbuggy` CC0 modules), Layer A declared geometry gate, `rx` Ratchet harness with honest null energy provenance (`D-100`), `T-1058` deterministic Previs `YUV4MPEG2` + `Cmono16` depth conditioning, offline Skill/MCP security gating (`TP1`-`TP4`, `LP1`-`LP4`), Equal-Law parity, and `D-093` hybrid `Ed25519 + ML-DSA-65` signatures. Live second-host browser verification executes on [playdimension.ai/proof#ggc-conformance](https://playdimension.ai/proof#ggc-conformance).
 
 ---
 
